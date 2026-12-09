@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./syvora-banner.png" alt="syvora: learn it by building it. Student tech community in Mannheim." width="100%">
+  <img src="./syvora-banner.png" alt="SYVORA, punched through by lime squares. Learn it by building it. Mannheim, Germany." width="100%">
 </p>
-
-<h3 align="center">learn it by building it.</h3>
 
 <p align="center">
   <a href="https://syvora.eu"><b>syvora.eu</b></a> ·
@@ -12,26 +10,21 @@
 
 ---
 
-**syvora** is a student-led tech community in Mannheim. We run hackathons, hands-on workshops and talks
-where you learn by building things together, with people from every university and every field.
-First hackathon? First line of code? Perfect. No experience needed, just curiosity.
+**Syvora** is a student-led tech community in Mannheim. We’re starting it to bring software, hardware
+and design into the same room. Bring a tool you know, a problem you’ve noticed, or a project you
+can’t finish on your own.
 
-### what we do
+### What we want to make happen
 
-| | format | what happens |
+| Format | What happens | You leave with |
 | --- | --- | --- |
-| 🛠️ | **build** | hackathons and build weekends: small teams, a real problem, a working demo at the end |
-| 🧪 | **labs** | hands-on workshops: pick up a tool, a method or a stack and actually use it |
-| 🎤 | **talks** | people who build and ship tell you how it really went |
-| 🤝 | **connect** | low-pressure evenings to meet the people you'll build with next |
+| **Hackathons** | Find a team, pick a problem and turn it into a working first version. | something your team built |
+| **Workshops** | Try a tool or technique with someone who uses it. | something you made |
+| **Experimental projects** | Room to keep building between events, test ideas with others, share what you learn. | a prototype |
 
-### next stop: `build_01`
+We’ll share confirmed dates on [Luma](https://luma.com/syvora).
 
-Our first hackathon in Mannheim is in the making: one weekend, one team, one idea that actually runs.
-Date, venue and sign-up are coming soon on [syvora.eu](https://syvora.eu).
+### Build Syvora with us
 
-### get involved
-
-- **Join an event:** everything is announced on [syvora.eu](https://syvora.eu).
-- **Help organise, mentor or partner with us:** write to [hello@syvora.eu](mailto:hello@syvora.eu).
+- **Run a workshop**, **bring a project** or **help with the first hackathon**: write to [hello@syvora.eu](mailto:hello@syvora.eu).
 - **Projects from our events** will live here on GitHub.
