@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./syvora-banner.png" alt="SYVORA, punched through by lime squares. Learn it by building it. Mannheim, Germany." width="100%">
+  <img src="./syvora-banner.png" alt="syvora: the SYVORA wordmark caught mid-glitch in lime and lilac. Learn it by building it. Mannheim · syvora.eu" width="100%">
 </p>
 
 <p align="center">
